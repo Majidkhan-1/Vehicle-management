@@ -1,0 +1,7 @@
+.git
+.gitignore
+.vscode
+out
+*.class
+frontend/node_modules
+frontend/dist
